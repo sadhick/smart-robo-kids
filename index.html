@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RoboMinds Kids Lab</title>
+  <meta
+    name="description"
+    content="A bright and playful AI and robotics portal for school kids to learn, imagine, and build."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <a class="brand" href="#top" aria-label="RoboMinds AI Portal home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 120 120" role="img">
+              <defs>
+                <linearGradient id="botGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#4ed8ff"></stop>
+                  <stop offset="100%" stop-color="#ff9a3d"></stop>
+                </linearGradient>
+              </defs>
+              <circle cx="60" cy="18" r="7" fill="#ffdd57"></circle>
+              <path d="M60 24V34" stroke="#13315c" stroke-width="6" stroke-linecap="round"></path>
+              <rect x="24" y="34" width="72" height="58" rx="22" fill="url(#botGlow)"></rect>
+              <rect x="34" y="45" width="52" height="34" rx="14" fill="#fff7ef"></rect>
+              <circle cx="49" cy="62" r="7" fill="#13315c"></circle>
+              <circle cx="71" cy="62" r="7" fill="#13315c"></circle>
+              <path d="M46 77c7 7 21 7 28 0" stroke="#13315c" stroke-width="5" stroke-linecap="round" fill="none"></path>
+              <path d="M24 52H14" stroke="#13315c" stroke-width="6" stroke-linecap="round"></path>
+              <path d="M96 52h10" stroke="#13315c" stroke-width="6" stroke-linecap="round"></path>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>RoboMinds</strong>
+            <span>Kids AI and Robot Lab</span>
+          </span>
+        </a>
+        <div class="nav-links">
+          <a href="#zones">Programs</a>
+          <a href="#projects">Projects</a>
+          <a href="#events">Events</a>
+          <a href="#join">Join</a>
+        </div>
+      </nav>
+
+      <div class="hero-content" id="top">
+        <section class="hero-copy">
+          <div class="mini-icons mini-icons-left" aria-hidden="true">
+            <span class="mini-badge chip-badge">AI</span>
+            <span class="mini-badge star-badge">★</span>
+          </div>
+          <p class="eyebrow">Fun Future Skills for Kids</p>
+          <h1>Play, Learn, and Build With Smart Robots.</h1>
+          <p class="hero-text">
+            A cheerful learning portal where kids explore artificial intelligence, friendly robots,
+            coding, and invention through colorful lessons, animated activities, and hands-on fun.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#zones">Start Learning</a>
+            <a class="button secondary" href="#projects">View Student Projects</a>
+          </div>
+
+          <div class="hero-pills" aria-label="Portal highlights">
+            <span>Fun AI Games</span>
+            <span>Happy Robot Builds</span>
+            <span>Creative Workshops</span>
+          </div>
+        </section>
+
+        <section class="hero-visual" aria-label="Illustration of friendly AI robot mascot">
+          <div class="mascot-card">
+            <div class="mini-aircraft aircraft-one" aria-hidden="true">
+              <svg viewBox="0 0 120 60">
+                <path d="M8 31h32l20-18h14l-8 18h18l16-8v8l-16 8H66l8 18H60L40 39H8z" fill="#fff8ef" stroke="#17305f" stroke-width="3" stroke-linejoin="round"></path>
+                <circle cx="24" cy="31" r="4" fill="#59d8ff"></circle>
+              </svg>
+            </div>
+            <div class="mini-aircraft aircraft-two" aria-hidden="true">
+              <svg viewBox="0 0 120 60">
+                <path d="M8 31h32l20-18h14l-8 18h18l16-8v8l-16 8H66l8 18H60L40 39H8z" fill="#fff8ef" stroke="#17305f" stroke-width="3" stroke-linejoin="round"></path>
+                <circle cx="24" cy="31" r="4" fill="#ff72c0"></circle>
+              </svg>
+            </div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="spark spark-one"></div>
+            <div class="spark spark-two"></div>
+            <div class="spark spark-three"></div>
+            <div class="tiny-tech tech-chip" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <rect x="18" y="18" width="28" height="28" rx="7" fill="#ffffff" stroke="#17305f" stroke-width="4"></rect>
+                <path d="M32 8v10M32 46v10M8 32h10M46 32h10M15 15l6 6M49 49l-6-6M49 15l-6 6M15 49l6-6" stroke="#17305f" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="tiny-tech tech-brain" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="M23 20c0-6 4-10 9-10 3 0 6 1 8 4 5 0 9 4 9 10 0 3-1 6-3 7 1 2 1 4 1 6 0 7-5 12-12 12H26c-6 0-11-5-11-11 0-3 1-6 3-8-2-2-3-5-3-8 0-6 4-10 8-10z" fill="#fff8ef" stroke="#17305f" stroke-width="4" stroke-linejoin="round"></path>
+                <path d="M24 32h16M28 24h8M28 40h8" stroke="#59d8ff" stroke-width="4" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="tiny-tech tech-gear" aria-hidden="true">
+              <svg viewBox="0 0 64 64">
+                <path d="M28 8h8l2 7 6 2 6-4 6 6-4 6 2 6 7 2v8l-7 2-2 6 4 6-6 6-6-4-6 2-2 7h-8l-2-7-6-2-6 4-6-6 4-6-2-6-7-2v-8l7-2 2-6-4-6 6-6 6 4 6-2z" fill="#ffffff" stroke="#17305f" stroke-width="3.5" stroke-linejoin="round"></path>
+                <circle cx="32" cy="32" r="8" fill="#ff9b43" stroke="#17305f" stroke-width="3"></circle>
+              </svg>
+            </div>
+            <div class="bot">
+              <div class="bot-antenna"></div>
+              <div class="bot-head">
+                <span class="bot-eye"></span>
+                <span class="bot-eye"></span>
+                <span class="bot-mouth"></span>
+              </div>
+              <div class="bot-body">
+                <span class="chest-chip"></span>
+              </div>
+            </div>
+            <div class="floating-card float-left">
+              <strong>AI Fun</strong>
+              <span>Games, stories, smart ideas</span>
+            </div>
+            <div class="floating-card float-right">
+              <strong>Robot Fun</strong>
+              <span>Lights, wheels, and making</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </header>
+
+    <main>
+      <section class="info-band">
+        <div>
+          <strong>Mission</strong>
+          <p>Make AI and robotics feel joyful, simple, and exciting for every curious child.</p>
+        </div>
+        <div>
+          <strong>Audience</strong>
+          <p>School kids, teachers, parents, clubs, and learning communities that love to explore.</p>
+        </div>
+        <div>
+          <strong>Approach</strong>
+          <p>Learn through stories, animation, mini projects, teamwork, and playful discovery.</p>
+        </div>
+      </section>
+
+      <section class="section" id="zones">
+        <div class="section-heading">
+          <p class="eyebrow">Learning Zones</p>
+          <h2>Choose your adventure and start exploring</h2>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card sky">
+            <h3>AI Adventures</h3>
+            <p>Meet smart machines, talking bots, and fun AI ideas explained in easy ways.</p>
+          </article>
+          <article class="feature-card orange">
+            <h3>Robot Workshop</h3>
+            <p>Build friendly robot ideas with movement, sensors, lights, and creative making.</p>
+          </article>
+          <article class="feature-card mint">
+            <h3>Mini Projects</h3>
+            <p>Turn lessons into games, tiny inventions, coding tasks, and hands-on challenges.</p>
+          </article>
+          <article class="feature-card pink">
+            <h3>Clubs and Events</h3>
+            <p>Join camps, classroom activities, contests, and happy teamwork sessions.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Why Kids Love It</p>
+          <h2>Made for curious minds, big dreams, and playful invention</h2>
+        </div>
+        <div class="benefit-list">
+          <article>
+            <h3>Easy and exciting</h3>
+            <p>Big ideas feel simple with bright visuals, fun explanations, and guided activities.</p>
+          </article>
+          <article>
+            <h3>Hands-on fun</h3>
+            <p>Kids learn by building, clicking, trying, testing, and seeing how things work.</p>
+          </article>
+          <article>
+            <h3>Creative confidence</h3>
+            <p>Every activity encourages imagination, teamwork, discovery, and proud little wins.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <div class="section-icons" aria-hidden="true">
+            <span class="icon-bubble">🤖</span>
+            <span class="icon-bubble">✈</span>
+            <span class="icon-bubble">AI</span>
+          </div>
+          <p class="eyebrow">Featured Builds</p>
+          <h2>Colorful project ideas kids will love to try</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-tag">Starter</span>
+            <h3>Rainbow Line Robot</h3>
+            <p>Create a simple robot that follows a path and learns where to go.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">AI</span>
+            <h3>Friendly Chat Buddy</h3>
+            <p>Design a cheerful helper bot that can answer fun questions and talk back.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">Vision</span>
+            <h3>See and Spot Game</h3>
+            <p>Explore computer vision by helping AI find shapes, toys, or classroom objects.</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">Innovation</span>
+            <h3>Magic Smart Room</h3>
+            <p>Mix electronics and smart ideas to make a tiny room that reacts and glows.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section event-banner" id="events">
+        <div>
+          <p class="eyebrow">Community Fun</p>
+          <h2>Fill the portal with robot fairs, AI games, clubs, and exciting events</h2>
+          <p>
+            Share school events, fun camps, classroom activities, robot shows, and teamwork challenges in one bright place.
+          </p>
+        </div>
+        <a class="button primary" href="#join">Plan an Event</a>
+      </section>
+
+      <section class="section join-section" id="join">
+        <div class="join-card">
+          <p class="eyebrow">Join the Adventure</p>
+          <h2>Bring happy AI and robot learning to more kids</h2>
+          <p>
+            Invite kids, teachers, parents, and school clubs to learn, create, and grow together through fun technology experiences.
+          </p>
+          <form class="join-form">
+            <label>
+              <span>Name</span>
+              <input type="text" placeholder="Your name">
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" placeholder="you@example.com">
+            </label>
+            <button type="button" class="button primary">Join Now</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
